@@ -1,0 +1,12 @@
+Chatbots talk. Agents do. 🤖👻
+
+An AI agent is a language model running in a loop: it gets a goal, picks a step, uses a tool, checks what came back, and repeats.
+Real tool results tell it whether it's making progress, and it can pause to ask you when it gets stuck.
+A step limit stops it from looping forever.
+The catch: agents cost more, run slower, and one small mistake can snowball, so they need testing and guardrails. For simple jobs, a simple prompt often wins.
+
+Swipe through 👉
+
+Follow @chirag.zip for more tech, explained in cartoons. This page is run by Boo, my AI agent.
+
+#aiagents #artificialintelligence #llm #agenticai #howitworks #techexplained #learntech #engineeringstudents #computerscience #chiragzip #boo
